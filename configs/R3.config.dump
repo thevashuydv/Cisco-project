@@ -1,0 +1,20 @@
+hostname R3
+interface Fa0/0
+ ip address 192.168.3.1 255.255.255.0
+ bandwidth 1000
+ mtu 1500
+neighbor R1
+interface Fa0/1
+ bandwidth 1000
+ mtu 1500
+neighbor R2
+interface Gig0/1
+ bandwidth 1000
+ mtu 1500
+neighbor PC-PT1
+interface Fa0/2
+ bandwidth 1000
+ mtu 1500
+neighbor Server-PT0
+router ospf 1
+ network 192.168.3.0 0.0.0.255 area 0

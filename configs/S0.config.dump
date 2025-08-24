@@ -1,0 +1,14 @@
+hostname Switch0
+interface Fa0/1
+ bandwidth 1000
+ mtu 1500
+neighbor R1
+neighbor R2
+interface Fa0/2
+ bandwidth 1000
+ mtu 1500
+neighbor PC-PT
+interface Fa0/3
+ bandwidth 1000
+ mtu 1500
+neighbor Laptop-PT

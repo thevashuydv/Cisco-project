@@ -1,0 +1,16 @@
+PC-PT:
+  app: data
+  regular_load: 100
+  peak_load: 200
+Laptop-PT:
+  app: data
+  regular_load: 100
+  peak_load: 200
+PC-PT1:
+  app: data
+  regular_load: 100
+  peak_load: 200
+Server-PT0:
+  app: video
+  regular_load: 100
+  peak_load: 800
